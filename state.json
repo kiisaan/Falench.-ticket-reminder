@@ -1,21 +1,5 @@
 {
  "cron_jobs": {
-  "2026-12-02T20:55:00+09:00|5|discord": {
-   "fire_at": "2026-12-02T20:55:00+09:00",
-   "hash": "88ea330e884f",
-   "id": 8984650,
-   "keys": [
-    "https://ticketdive.com/event/HU7KyTxfOdaeyH|2026-12-02T21:00:00+09:00|前売|5"
-   ]
-  },
-  "2026-12-02T20:55:00+09:00|5|line": {
-   "fire_at": "2026-12-02T20:55:00+09:00",
-   "hash": "2edc797cf3f0",
-   "id": 8984651,
-   "keys": [
-    "https://ticketdive.com/event/HU7KyTxfOdaeyH|2026-12-02T21:00:00+09:00|前売|5"
-   ]
-  },
   "2026-12-02T21:55:00+09:00|5|discord": {
    "fire_at": "2026-12-02T21:55:00+09:00",
    "hash": "6d258fdbdf91",
