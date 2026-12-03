@@ -1,5 +1,22 @@
 {
- "cron_jobs": {},
+ "cron_jobs": {
+  "2026-12-05T10:55:00+09:00|5|discord": {
+   "fire_at": "2026-12-05T10:55:00+09:00",
+   "hash": "daea70cfffa2",
+   "id": 8997345,
+   "keys": [
+    "https://ticketdive.com/event/lnanfesta1205|2026-12-05T11:00:00+09:00|当日券販売|5"
+   ]
+  },
+  "2026-12-05T10:55:00+09:00|5|line": {
+   "fire_at": "2026-12-05T10:55:00+09:00",
+   "hash": "da6da27daa72",
+   "id": 8997346,
+   "keys": [
+    "https://ticketdive.com/event/lnanfesta1205|2026-12-05T11:00:00+09:00|当日券販売|5"
+   ]
+  }
+ },
  "events": {
   "https://livepocket.jp/e/megu_hapiba2026": {
    "event_date": "2026年12月26日(土)〜2026年12月26日(土)",
