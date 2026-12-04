@@ -3,17 +3,17 @@
   "2026-12-05T10:55:00+09:00|5|discord": {
    "fire_at": "2026-12-05T10:55:00+09:00",
    "hash": "daea70cfffa2",
-   "id": 8997345,
+   "id": 9009982,
    "keys": [
-    "https://ticketdive.com/event/lnanfesta1205|2026-12-05T11:00:00+09:00|当日券販売|5"
+    "https://ticketdive.com/event/lnanfesta1205|2026-12-05T11:00:00+09:00|一般販売|5"
    ]
   },
   "2026-12-05T10:55:00+09:00|5|line": {
    "fire_at": "2026-12-05T10:55:00+09:00",
    "hash": "da6da27daa72",
-   "id": 8997346,
+   "id": 9009984,
    "keys": [
-    "https://ticketdive.com/event/lnanfesta1205|2026-12-05T11:00:00+09:00|当日券販売|5"
+    "https://ticketdive.com/event/lnanfesta1205|2026-12-05T11:00:00+09:00|一般販売|5"
    ]
   }
  },
