@@ -32,7 +32,7 @@
    ],
    "source": "LivePocket",
    "title": "桃瀬めぐ生誕祭2026",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://livepocket.jp/e/megu_hapiba2026"
   },
   "https://livepocket.jp/e/ring-1205": {
@@ -49,7 +49,7 @@
    ],
    "source": "LivePocket",
    "title": "Falench.単独公演『白くなった街と今年も待つ君へ』",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://livepocket.jp/e/ring-1205"
   },
   "https://livepocket.jp/e/shibuya-1230": {
@@ -66,7 +66,7 @@
    ],
    "source": "LivePocket",
    "title": "Falench.単独公演『2026忘年会』",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://livepocket.jp/e/shibuya-1230"
   },
   "https://ticketdive.com/event/261206_BBH": {
@@ -83,7 +83,7 @@
    ],
    "source": "TicketDive",
    "title": "バズバズリサイタル HOT!!",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/261206_BBH"
   },
   "https://ticketdive.com/event/HU7KyTxfOdaeyH": {
@@ -100,7 +100,7 @@
    ],
    "source": "TicketDive",
    "title": "ライブジム 第85弾",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/HU7KyTxfOdaeyH"
   },
   "https://ticketdive.com/event/SPARK2026_winter": {
@@ -166,7 +166,7 @@
    ],
    "source": "TicketDive",
    "title": "SPARK 2026 -秋葉原冬祭-",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/SPARK2026_winter"
   },
   "https://ticketdive.com/event/X63iJwEt9CH8oz": {
@@ -183,7 +183,7 @@
    ],
    "source": "TicketDive",
    "title": "すこフェス Day17",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/X63iJwEt9CH8oz"
   },
   "https://ticketdive.com/event/idolcapsule_mini_vol3": {
@@ -200,25 +200,8 @@
    ],
    "source": "TicketDive",
    "title": "IDOL CAPSULE mini vol.3",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/idolcapsule_mini_vol3"
-  },
-  "https://ticketdive.com/event/l0f3kPvVq12Yfq": {
-   "event_date": "2026/12/2(水)",
-   "event_day": "2026-12-02",
-   "sales": [
-    {
-     "has_time": true,
-     "name": "前売",
-     "start": "2026-11-27T20:00:00+09:00",
-     "text": "startApply=2026-11-27T11:00:00.000Z",
-     "type": "unknown"
-    }
-   ],
-   "source": "TicketDive",
-   "title": "ライブジム 第82弾",
-   "updated": "2026-12-02T23:52:03+09:00",
-   "url": "https://ticketdive.com/event/l0f3kPvVq12Yfq"
   },
   "https://ticketdive.com/event/lnanfesta1205": {
    "event_date": "2026/12/5(土)",
@@ -233,7 +216,7 @@
     },
     {
      "has_time": true,
-     "name": "当日券販売",
+     "name": "一般販売",
      "start": "2026-12-05T11:00:00+09:00",
      "text": "startApply=2026-12-05T02:00:00.000Z",
      "type": "unknown"
@@ -241,7 +224,7 @@
    ],
    "source": "TicketDive",
    "title": "『Lなんフェスタ-BLAZE GOTANDA SP-』",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/lnanfesta1205"
   },
   "https://ticketdive.com/event/spark2026_onlineticket": {
@@ -258,13 +241,14 @@
    ],
    "source": "TicketDive",
    "title": "SPARK 2026 -秋葉原冬祭- 『冬の一番星は誰だ！』応援チケット",
-   "updated": "2026-12-04T20:51:53+09:00",
+   "updated": "2026-12-05T00:21:53+09:00",
    "url": "https://ticketdive.com/event/spark2026_onlineticket"
   }
  },
- "last_collect": "2026-12-04T20:51:53+09:00",
+ "last_collect": "2026-12-05T00:21:53+09:00",
  "lp_excluded": {
   "https://livepocket.jp/e/0103goo": "2027-01-03",
+  "https://livepocket.jp/e/0384v": "2026-12-18",
   "https://livepocket.jp/e/09sedai20270130": "2027-01-30",
   "https://livepocket.jp/e/0_7ql": "2027-05-31",
   "https://livepocket.jp/e/0feub": "2027-03-21",
@@ -413,6 +397,7 @@
   "https://livepocket.jp/e/gfm20270223": "2027-02-23",
   "https://livepocket.jp/e/ghmsl": "2026-12-20",
   "https://livepocket.jp/e/glimmer_bb": "2027-02-03",
+  "https://livepocket.jp/e/golazo_zt2027": "2027-01-10",
   "https://livepocket.jp/e/gold-e7": "2027-02-02",
   "https://livepocket.jp/e/goodxmas": "2026-12-25",
   "https://livepocket.jp/e/goqzy": "2027-01-25",
@@ -428,6 +413,7 @@
   "https://livepocket.jp/e/hdmd7": "2026-12-25",
   "https://livepocket.jp/e/hijaxx_kokugo": "2027-01-28",
   "https://livepocket.jp/e/hinatabd2026": "2026-12-19",
+  "https://livepocket.jp/e/hlzl5": "2027-03-23",
   "https://livepocket.jp/e/howhow_friends": "2026-12-19",
   "https://livepocket.jp/e/hpqqp": "2026-12-31",
   "https://livepocket.jp/e/hws_21": "2027-01-12",
@@ -440,6 +426,7 @@
   "https://livepocket.jp/e/jd8o9": "2026-12-29",
   "https://livepocket.jp/e/jjt3i": "2027-03-21",
   "https://livepocket.jp/e/jnd_k": "2027-03-30",
+  "https://livepocket.jp/e/jo0-u": "2027-03-25",
   "https://livepocket.jp/e/jopcx": "2026-12-27",
   "https://livepocket.jp/e/jpb0t": "2026-12-04",
   "https://livepocket.jp/e/jpwzo": "2026-12-16",
@@ -460,6 +447,7 @@
   "https://livepocket.jp/e/liveaudio_motegismith": "2026-12-12",
   "https://livepocket.jp/e/lo0bh": "2026-12-20",
   "https://livepocket.jp/e/love_d19": "2027-01-04",
+  "https://livepocket.jp/e/loveandlove0225": "2027-02-25",
   "https://livepocket.jp/e/lslhd": "2026-12-19",
   "https://livepocket.jp/e/ludensgloria": "2027-01-29",
   "https://livepocket.jp/e/lulu1128": "2026-11-28",
@@ -481,6 +469,7 @@
   "https://livepocket.jp/e/naoto-itoi-hidenori_nagoya_event": "2026-12-19",
   "https://livepocket.jp/e/narciss20261217": "2026-12-17",
   "https://livepocket.jp/e/nbnf-vol1": "2027-01-15",
+  "https://livepocket.jp/e/necessities_vol2": "2027-01-21",
   "https://livepocket.jp/e/nfo4v": "2026-12-18",
   "https://livepocket.jp/e/north_christmas2026": "2026-12-23",
   "https://livepocket.jp/e/nrqzz": "2026-12-26",
@@ -547,15 +536,18 @@
   "https://livepocket.jp/e/tjc_c": "2026-12-26",
   "https://livepocket.jp/e/tokkyu2archive": "2026-11-30",
   "https://livepocket.jp/e/tqc-n": "2027-01-21",
+  "https://livepocket.jp/e/tune-file6": "2026-12-30",
   "https://livepocket.jp/e/u2_bz": "2026-12-31",
   "https://livepocket.jp/e/u5rm5": "2027-02-14",
   "https://livepocket.jp/e/ucchae20261201": "2026-12-01",
   "https://livepocket.jp/e/ueno1124": "2026-11-24",
+  "https://livepocket.jp/e/ueno1204": "2026-12-04",
   "https://livepocket.jp/e/uk21a": "2027-01-31",
   "https://livepocket.jp/e/umi_10thanniversary": "2026-12-14",
   "https://livepocket.jp/e/unqgm": "2027-01-09",
   "https://livepocket.jp/e/us_k3": "2027-02-20",
   "https://livepocket.jp/e/usyz9": "2027-01-16",
+  "https://livepocket.jp/e/uw_nwiw": "2027-01-09",
   "https://livepocket.jp/e/v_k5q": "2026-12-31",
   "https://livepocket.jp/e/vd3zq": "2027-02-02",
   "https://livepocket.jp/e/vent_20261229": "2026-12-29",
