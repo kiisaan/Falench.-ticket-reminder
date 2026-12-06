@@ -1,5 +1,22 @@
 {
- "cron_jobs": {},
+ "cron_jobs": {
+  "2026-12-07T19:55:00+09:00|5|discord": {
+   "fire_at": "2026-12-07T19:55:00+09:00",
+   "hash": "03131691045f",
+   "id": 9021932,
+   "keys": [
+    "https://ticketdive.com/event/livegymXmasLIVE|2026-12-07T20:00:00+09:00|前売|5"
+   ]
+  },
+  "2026-12-07T19:55:00+09:00|5|line": {
+   "fire_at": "2026-12-07T19:55:00+09:00",
+   "hash": "b7fbe3c1d967",
+   "id": 9021934,
+   "keys": [
+    "https://ticketdive.com/event/livegymXmasLIVE|2026-12-07T20:00:00+09:00|前売|5"
+   ]
+  }
+ },
  "events": {
   "https://livepocket.jp/e/megu_hapiba2026": {
    "event_date": "2026年12月26日(土)〜2026年12月26日(土)",
