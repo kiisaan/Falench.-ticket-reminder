@@ -82,7 +82,7 @@
    ],
    "source": "LivePocket",
    "title": "桃瀬めぐ生誕祭2026",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://livepocket.jp/e/megu_hapiba2026"
   },
   "https://livepocket.jp/e/nagoya0228": {
@@ -99,25 +99,8 @@
    ],
    "source": "LivePocket",
    "title": "Falench.4th AnniversaryLIVE『Time Goes on in NAGOYA』",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://livepocket.jp/e/nagoya0228"
-  },
-  "https://livepocket.jp/e/ring-1205": {
-   "event_date": "2026年12月5日(土)〜2026年12月5日(土)",
-   "event_day": "2026-12-05",
-   "sales": [
-    {
-     "has_time": true,
-     "name": "先着販売受付",
-     "start": "2026-11-16T21:00:00+09:00",
-     "text": "2026年11月16日(月) 21:00〜2026年12月5日(土) 11:00",
-     "type": "first_come"
-    }
-   ],
-   "source": "LivePocket",
-   "title": "Falench.単独公演『白くなった街と今年も待つ君へ』",
-   "updated": "2026-12-07T22:52:05+09:00",
-   "url": "https://livepocket.jp/e/ring-1205"
   },
   "https://livepocket.jp/e/shibuya-1230": {
    "event_date": "2026年12月30日(水)〜2026年12月30日(水)",
@@ -133,7 +116,7 @@
    ],
    "source": "LivePocket",
    "title": "Falench.単独公演『2026忘年会』",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://livepocket.jp/e/shibuya-1230"
   },
   "https://ticketdive.com/event/261206_BBH": {
@@ -167,7 +150,7 @@
    ],
    "source": "TicketDive",
    "title": "バズバズリサイタルX 'Masのチケット｜2026/12/26・渋谷音楽堂",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/261226_BBX"
   },
   "https://ticketdive.com/event/AGEFES20261220": {
@@ -184,7 +167,7 @@
    ],
    "source": "TicketDive",
    "title": "AGE FESのチケット｜2026/12/20・新宿WALLY",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/AGEFES20261220"
   },
   "https://ticketdive.com/event/HU7KyTxfOdaeyH": {
@@ -201,7 +184,7 @@
    ],
    "source": "TicketDive",
    "title": "ライブジム 第85弾のチケット｜2026/12/11・渋谷VIDENT",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/HU7KyTxfOdaeyH"
   },
   "https://ticketdive.com/event/KP_0113": {
@@ -225,74 +208,8 @@
    ],
    "source": "TicketDive",
    "title": "KAWAII PARTYのチケット｜2028/01/13・渋谷VIDENT",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/KP_0113"
-  },
-  "https://ticketdive.com/event/SPARK2026_winter": {
-   "event_date": "2026/12/5(土) 〜",
-   "event_day": "2026-12-05",
-   "sales": [
-    {
-     "has_time": true,
-     "name": "【DAY1】VIPチケット先行抽選",
-     "start": "2026-11-05T21:00:00+09:00",
-     "text": "startApply=2026-11-05T12:00:00.000Z",
-     "type": "lottery"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY1】VIPチケット",
-     "start": "2026-11-16T13:00:45.280000+09:00",
-     "text": "startLottery=2026-11-16T04:00:45.280Z",
-     "type": "lottery"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY2】VIPチケット先行抽選",
-     "start": "2026-11-05T21:00:00+09:00",
-     "text": "startApply=2026-11-05T12:00:00.000Z",
-     "type": "lottery"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY2】VIPチケット",
-     "start": "2026-11-16T13:00:27.960000+09:00",
-     "text": "startLottery=2026-11-16T04:00:27.960Z",
-     "type": "lottery"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY1】一般チケット一般販売",
-     "start": "2026-11-05T21:00:00+09:00",
-     "text": "startApply=2026-11-05T12:00:00.000Z",
-     "type": "unknown"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY2】一般チケット一般販売",
-     "start": "2026-11-05T21:00:00+09:00",
-     "text": "startApply=2026-11-05T12:00:00.000Z",
-     "type": "unknown"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY1】VIPチケット一般販売",
-     "start": "2026-11-16T21:00:00+09:00",
-     "text": "startApply=2026-11-16T12:00:00.000Z",
-     "type": "unknown"
-    },
-    {
-     "has_time": true,
-     "name": "【DAY2】VIPチケット一般販売",
-     "start": "2026-11-16T21:00:00+09:00",
-     "text": "startApply=2026-11-16T12:00:00.000Z",
-     "type": "unknown"
-    }
-   ],
-   "source": "TicketDive",
-   "title": "SPARK 2026 -秋葉原冬祭-",
-   "updated": "2026-12-06T23:22:11+09:00",
-   "url": "https://ticketdive.com/event/SPARK2026_winter"
   },
   "https://ticketdive.com/event/ViblueEBISU1220": {
    "event_date": "2026/12/20(日)",
@@ -308,7 +225,7 @@
    ],
    "source": "TicketDive",
    "title": "ライブジムVSTARのチケット｜2026/12/20・Viblue EBISU",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/ViblueEBISU1220"
   },
   "https://ticketdive.com/event/X63iJwEt9CH8oz": {
@@ -325,7 +242,7 @@
    ],
    "source": "TicketDive",
    "title": "すこフェス Day17のチケット｜2026/12/12・渋谷スターラウンジ",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/X63iJwEt9CH8oz"
   },
   "https://ticketdive.com/event/idolcapsule_mini_vol3": {
@@ -342,7 +259,7 @@
    ],
    "source": "TicketDive",
    "title": "IDOL CAPSULE mini vol.3のチケット｜2026/12/09・SHIBUYA VIDENT",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/idolcapsule_mini_vol3"
   },
   "https://ticketdive.com/event/lJCaOWmnXXgSCw": {
@@ -359,7 +276,7 @@
    ],
    "source": "TicketDive",
    "title": "すこフェスDay18のチケット｜2026/12/13・新宿WALLY",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/lJCaOWmnXXgSCw"
   },
   "https://ticketdive.com/event/livegymXmasLIVE": {
@@ -376,32 +293,8 @@
    ],
    "source": "TicketDive",
    "title": "ライブジム Xmas LIVEのチケット｜2026/12/25・渋谷VIDENT",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/livegymXmasLIVE"
-  },
-  "https://ticketdive.com/event/lnanfesta1205": {
-   "event_date": "2026/12/5(土)",
-   "event_day": "2026-12-05",
-   "sales": [
-    {
-     "has_time": true,
-     "name": "一般販売",
-     "start": "2026-11-22T22:30:00+09:00",
-     "text": "startApply=2026-11-22T13:30:00.000Z",
-     "type": "unknown"
-    },
-    {
-     "has_time": true,
-     "name": "一般販売",
-     "start": "2026-12-05T11:00:00+09:00",
-     "text": "startApply=2026-12-05T02:00:00.000Z",
-     "type": "unknown"
-    }
-   ],
-   "source": "TicketDive",
-   "title": "『Lなんフェスタ-BLAZE GOTANDA SP-』",
-   "updated": "2026-12-05T23:51:51+09:00",
-   "url": "https://ticketdive.com/event/lnanfesta1205"
   },
   "https://ticketdive.com/event/spark2026_onlineticket": {
    "event_date": "2026/12/6(日)",
@@ -434,7 +327,7 @@
    ],
    "source": "TicketDive",
    "title": "すこフェス NEXT？？のチケット｜2026/12/13・新宿WALLY",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/sukofes-NEXT"
   },
   "https://ticketdive.com/event/tgg_0117": {
@@ -443,22 +336,22 @@
    "sales": [
     {
      "has_time": true,
-     "name": "一般販売",
-     "start": "2026-12-07T20:00:00+09:00",
-     "text": "startApply=2026-12-07T11:00:00.000Z",
-     "type": "unknown"
-    },
-    {
-     "has_time": true,
      "name": "先行抽選",
      "start": "2026-12-07T20:00:00+09:00",
      "text": "startApply=2026-12-07T11:00:00.000Z",
      "type": "lottery"
+    },
+    {
+     "has_time": true,
+     "name": "一般販売",
+     "start": "2026-12-11T20:00:00+09:00",
+     "text": "startApply=2026-12-11T11:00:00.000Z",
+     "type": "unknown"
     }
    ],
    "source": "TicketDive",
    "title": "1/17(日) TOKYO GIRLS GIRLS extra!!のチケット｜2027/01/17・APEXIA / ACE / ARASH…",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/tgg_0117"
   },
   "https://ticketdive.com/event/tgg__0116": {
@@ -482,11 +375,11 @@
    ],
    "source": "TicketDive",
    "title": "1/16(土) TOKYO GIRLS GIRLS extra!!のチケット｜2027/01/16・APEXIA / ARASHI",
-   "updated": "2026-12-07T22:52:05+09:00",
+   "updated": "2026-12-08T02:21:54+09:00",
    "url": "https://ticketdive.com/event/tgg__0116"
   }
  },
- "last_collect": "2026-12-07T22:52:05+09:00",
+ "last_collect": "2026-12-08T02:21:54+09:00",
  "lp_excluded": {
   "https://livepocket.jp/e/0103goo": "2027-01-03",
   "https://livepocket.jp/e/0384v": "2026-12-18",
@@ -823,6 +716,7 @@
   "https://livepocket.jp/e/ucchae20261201": "2026-12-01",
   "https://livepocket.jp/e/ueno1124": "2026-11-24",
   "https://livepocket.jp/e/ueno1204": "2026-12-04",
+  "https://livepocket.jp/e/ueno1207": "2026-12-07",
   "https://livepocket.jp/e/uk21a": "2027-01-31",
   "https://livepocket.jp/e/umi_10thanniversary": "2026-12-14",
   "https://livepocket.jp/e/unqgm": "2027-01-09",
