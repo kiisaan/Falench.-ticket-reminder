@@ -2,16 +2,16 @@
  "cron_jobs": {
   "2026-12-07T19:55:00+09:00|5|discord": {
    "fire_at": "2026-12-07T19:55:00+09:00",
-   "hash": "03131691045f",
-   "id": 9021932,
+   "hash": "c09641a316f0",
+   "id": 9025363,
    "keys": [
     "https://ticketdive.com/event/livegymXmasLIVE|2026-12-07T20:00:00+09:00|前売|5"
    ]
   },
   "2026-12-07T19:55:00+09:00|5|line": {
    "fire_at": "2026-12-07T19:55:00+09:00",
-   "hash": "b7fbe3c1d967",
-   "id": 9021934,
+   "hash": "8a1aacca907b",
+   "id": 9025364,
    "keys": [
     "https://ticketdive.com/event/livegymXmasLIVE|2026-12-07T20:00:00+09:00|前売|5"
    ]
