@@ -15,6 +15,22 @@
    "keys": [
     "https://ticketdive.com/event/kWH4za63sCOneHuaonR2|2026-12-12T21:00:00+09:00|一般販売|5"
    ]
+  },
+  "2026-12-14T20:55:00+09:00|5|discord": {
+   "fire_at": "2026-12-14T20:55:00+09:00",
+   "hash": "ac482223466d",
+   "id": 9064305,
+   "keys": [
+    "https://ticketdive.com/event/KP_0113|2026-12-14T21:00:00+09:00|先着販売|5"
+   ]
+  },
+  "2026-12-14T20:55:00+09:00|5|line": {
+   "fire_at": "2026-12-14T20:55:00+09:00",
+   "hash": "dd456ef4b202",
+   "id": 9064306,
+   "keys": [
+    "https://ticketdive.com/event/KP_0113|2026-12-14T21:00:00+09:00|先着販売|5"
+   ]
   }
  },
  "events": {
