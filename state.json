@@ -1,22 +1,5 @@
 {
- "cron_jobs": {
-  "2026-12-18T21:55:00+09:00|5|discord": {
-   "fire_at": "2026-12-18T21:55:00+09:00",
-   "hash": "7db25b306134",
-   "id": 9109424,
-   "keys": [
-    "https://ticketdive.com/event/cbZK7cr8abSj85|2026-12-18T22:00:00+09:00|前売|5"
-   ]
-  },
-  "2026-12-18T21:55:00+09:00|5|line": {
-   "fire_at": "2026-12-18T21:55:00+09:00",
-   "hash": "229d1939c5e5",
-   "id": 9109425,
-   "keys": [
-    "https://ticketdive.com/event/cbZK7cr8abSj85|2026-12-18T22:00:00+09:00|前売|5"
-   ]
-  }
- },
+ "cron_jobs": {},
  "events": {
   "https://livepocket.jp/e/megu_hapiba2026": {
    "event_date": "2026年12月26日(土)〜2026年12月26日(土)",
