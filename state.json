@@ -1,23 +1,6 @@
 {
  "cron_jobs": {},
  "events": {
-  "https://livepocket.jp/e/megu_hapiba2026": {
-   "event_date": "2026年12月26日(土)〜2026年12月26日(土)",
-   "event_day": "2026-12-26",
-   "sales": [
-    {
-     "has_time": true,
-     "name": "先着販売受付",
-     "start": "2026-11-29T23:00:00+09:00",
-     "text": "2026年11月29日(日) 23:00〜2026年12月26日(土) 18:00",
-     "type": "first_come"
-    }
-   ],
-   "source": "LivePocket",
-   "title": "桃瀬めぐ生誕祭2026",
-   "updated": "2026-12-11T06:51:50+09:00",
-   "url": "https://livepocket.jp/e/megu_hapiba2026"
-  },
   "https://livepocket.jp/e/nagoya0228": {
    "event_date": "2027年2月28日(日)〜2027年2月28日(日)",
    "event_day": "2027-02-28",
@@ -52,23 +35,6 @@
    "updated": "2026-12-11T06:51:50+09:00",
    "url": "https://livepocket.jp/e/shibuya-1230"
   },
-  "https://ticketdive.com/event/261226_BBX": {
-   "event_date": "2026/12/26(土)",
-   "event_day": "2026-12-26",
-   "sales": [
-    {
-     "has_time": true,
-     "name": "一般販売",
-     "start": "2026-12-08T22:00:00+09:00",
-     "text": "startApply=2026-12-08T13:00:00.000Z",
-     "type": "unknown"
-    }
-   ],
-   "source": "TicketDive",
-   "title": "バズバズリサイタルX 'Masのチケット｜2026/12/26・渋谷音楽堂",
-   "updated": "2026-12-26T22:51:04+09:00",
-   "url": "https://ticketdive.com/event/261226_BBX"
-  },
   "https://ticketdive.com/event/270120_buzzbuzz": {
    "event_date": "2027/1/20(水)",
    "event_day": "2027-01-20",
@@ -83,7 +49,7 @@
    ],
    "source": "TicketDive",
    "title": "バズバズリサイタルのチケット｜2027/01/20・duo MUSIC EXCHANGE",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/270120_buzzbuzz"
   },
   "https://ticketdive.com/event/KP_0113": {
@@ -114,7 +80,7 @@
    ],
    "source": "TicketDive",
    "title": "KAWAII PARTYのチケット｜2027/01/13・渋谷VIDENT",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/KP_0113"
   },
   "https://ticketdive.com/event/KP_0126": {
@@ -145,7 +111,7 @@
    ],
    "source": "TicketDive",
    "title": "1/26(火) KAWAII PARTY CIRCUIT DXのチケット｜2027/01/26・渋谷14会場",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/KP_0126"
   },
   "https://ticketdive.com/event/KP__0109": {
@@ -176,7 +142,7 @@
    ],
    "source": "TicketDive",
    "title": "1/9(土) KAWAII PARTY CIRCUITのチケット｜2027/01/09・渋谷6会場",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/KP__0109"
   },
   "https://ticketdive.com/event/M1gIVwkUbeTuny": {
@@ -193,7 +159,7 @@
    ],
    "source": "TicketDive",
    "title": "ライブジム 第88弾のチケット｜2027/01/11・渋谷RING",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/M1gIVwkUbeTuny"
   },
   "https://ticketdive.com/event/Nt4LyrcNC6yAoe": {
@@ -227,7 +193,7 @@
    ],
    "source": "TicketDive",
    "title": "年忘れのチケット｜2026/12/30・渋谷VIDENT",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/cbZK7cr8abSj85"
   },
   "https://ticketdive.com/event/chulamatyuri_0212": {
@@ -251,7 +217,7 @@
    ],
    "source": "TicketDive",
    "title": "ちゅらまちゅりサーキットのチケット｜2027/02/12・WWW X / WWW他",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/chulamatyuri_0212"
   },
   "https://ticketdive.com/event/ex0117": {
@@ -268,7 +234,7 @@
    ],
    "source": "TicketDive",
    "title": "エクスクラメーション!!!のチケット｜2027/01/17・渋谷VIDENT",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/ex0117"
   },
   "https://ticketdive.com/event/tgg_0117": {
@@ -299,7 +265,7 @@
    ],
    "source": "TicketDive",
    "title": "1/17(日) TOKYO GIRLS GIRLS extra!!のチケット｜2027/01/17・APEXIA / ACE / ARASH…",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/tgg_0117"
   },
   "https://ticketdive.com/event/tgg_0206": {
@@ -330,7 +296,7 @@
    ],
    "source": "TicketDive",
    "title": "2/6(土) TOKYO GIRLS GIRLS extra!!のチケット｜2027/02/06・APEXIA / バトゥール東京 / WA…",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/tgg_0206"
   },
   "https://ticketdive.com/event/tgg__0116": {
@@ -361,7 +327,7 @@
    ],
    "source": "TicketDive",
    "title": "1/16(土) TOKYO GIRLS GIRLS extra!!のチケット｜2027/01/16・APEXIA / ACE / ARASH…",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/tgg__0116"
   },
   "https://ticketdive.com/event/tgg__0223": {
@@ -392,11 +358,11 @@
    ],
    "source": "TicketDive",
    "title": "2/23(火祝) TOKYO GIRLS GIRLS extra!!のチケット｜2027/02/23・APEXIA / バトゥール東京 / …",
-   "updated": "2026-12-28T22:51:35+09:00",
+   "updated": "2026-12-29T02:21:11+09:00",
    "url": "https://ticketdive.com/event/tgg__0223"
   }
  },
- "last_collect": "2026-12-28T22:51:35+09:00",
+ "last_collect": "2026-12-29T02:21:11+09:00",
  "lp_excluded": {
   "https://livepocket.jp/e/0103goo": "2027-01-03",
   "https://livepocket.jp/e/0322-shimeikaikan": "2027-03-22",
